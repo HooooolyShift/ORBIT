@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.orbit.table21" android:versionCode="3" android:versionName="0.3.0">
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+<uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35"/>
+<application android:icon="@drawable/orbit" android:label="ORBIT" android:allowBackup="false" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+<provider android:name=".UpdateFile" android:authorities="cn.orbit.table21.update" android:exported="false" android:grantUriPermissions="true"/>
+<activity android:name=".Main" android:exported="true" android:screenOrientation="sensorLandscape" android:configChanges="screenSize|orientation|keyboardHidden|smallestScreenSize">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>
